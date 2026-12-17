@@ -1,5 +1,4 @@
 # Local copy of the original game build: reference only, never commit
 game.original.js
 
-# Local-only Claude Code settings
-.claude/settings.local.json
+.claude/
